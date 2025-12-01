@@ -1,0 +1,11 @@
+brand,model,year,mileage,fuel,transmission,price 
+Ford,Fiesta,2015,85000,Gasolina,Manual,32000 
+Chevrolet,Onix,2019,42000,Flex,Manual,52000 
+Volkswagen,Gol,2016,78000,Flex,Manual,36000 
+Hyundai,HB20,2020,30000,Flex,Manual,65000 
+Toyota,Corolla,2018,60000,Flex,Automatico,78000 
+Honda,Civic,2017,72000,Flex,Automatico,75000 
+Fiat,Palio,2014,98000,Gasolina,Manual,25000 
+Renault,Sandero,2016,70000,Flex,Manual,34000 
+Jeep,Renegade,2021,25000,Flex,Automatico,98000 
+Chevrolet,Tracker,2020,40000,Flex,Automatico,89000 
